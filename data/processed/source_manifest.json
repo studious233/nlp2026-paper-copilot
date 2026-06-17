@@ -1,0 +1,42 @@
+[
+  {
+    "venue": "EACL 2026",
+    "track": "Main Conference",
+    "url": "https://2026.eacl.org/program/main-accepted/",
+    "record_type": "paper",
+    "status": "public",
+    "fetched": true,
+    "records": 445,
+    "raw_file": "EACL_2026_Main_Conference.html"
+  },
+  {
+    "venue": "EACL 2026",
+    "track": "Findings",
+    "url": "https://2026.eacl.org/program/findings-accepted/",
+    "record_type": "paper",
+    "status": "public",
+    "fetched": true,
+    "records": 355,
+    "raw_file": "EACL_2026_Findings.html"
+  },
+  {
+    "venue": "EACL 2026",
+    "track": "Industry Track",
+    "url": "https://2026.eacl.org/program/industry-accepted/",
+    "record_type": "paper",
+    "status": "public",
+    "fetched": true,
+    "records": 71,
+    "raw_file": "EACL_2026_Industry_Track.html"
+  },
+  {
+    "venue": "EACL 2026",
+    "track": "Student Research Workshop",
+    "url": "https://2026.eacl.org/program/srw-accepted/",
+    "record_type": "paper",
+    "status": "public",
+    "fetched": true,
+    "records": 75,
+    "raw_file": "EACL_2026_Student_Research_Workshop.html"
+  }
+]

@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>NLP 2026 Research Radar</title>
+    <link rel="stylesheet" href="/styles.css?v=20260609n" />
+  </head>
+  <body>
+    <div class="shell">
+      <aside class="rail" aria-label="项目导航">
+        <div class="brand">
+          <div class="brand-mark" aria-hidden="true">N26</div>
+          <div>
+            <p class="eyebrow">NLP Research</p>
+            <h1>NLP 2026 Radar</h1>
+          </div>
+        </div>
+        <nav class="nav-list" aria-label="页面导航">
+          <a href="/" data-route="/" class="nav-link active">总览</a>
+          <a href="/hotspots" data-route="/hotspots" class="nav-link">热点</a>
+          <a href="/chat" data-route="/chat" class="nav-link">问答</a>
+          <a href="/knowledge" data-route="/knowledge" class="nav-link">知识库</a>
+        </nav>
+        <div class="rail-note">
+          <span class="status-dot"></span>
+          <span>只做项目演示版，未生成报告/PPT/视频</span>
+        </div>
+      </aside>
+
+      <main class="workspace" id="workspace">
+        <section class="view overview-view" data-view="overview" aria-labelledby="overviewTitle">
+          <div class="topbar">
+            <div>
+              <p class="eyebrow">Research Radar · Evidence Dashboard</p>
+              <h2 id="overviewTitle">NLP 2026 研究热点分析平台</h2>
+              <p class="lead">
+                这个项目的目标是把 2026 公开 NLP 论文、征稿主题和共享任务整理成一个可检索、可统计、可问答的研究知识库，用数据说明近期 NLP 在关注什么，并为问答回答提供可追溯证据。
+              </p>
+            </div>
+            <div class="build-card" aria-live="polite">
+              <span>数据构建时间</span>
+              <strong id="builtAt">读取中</strong>
+              <small id="datasetNote">等待数据接口返回</small>
+            </div>
+          </div>
+
+          <div class="metric-grid" aria-label="项目指标">
+            <article class="metric">
+              <span>公开记录</span>
+              <strong id="recordCount">0</strong>
+              <small>论文、征稿主题、共享任务</small>
+            </article>
+            <article class="metric">
+              <span>论文样本</span>
+              <strong id="paperCount">0</strong>
+              <small>EACL 2026 已公开数据</small>
+            </article>
+            <article class="metric">
+              <span>研究主题</span>
+              <strong id="topicCount">0</strong>
+              <small>由论文标题和会议主题归纳</small>
+            </article>
+            <article class="metric">
+              <span>数据源状态</span>
+              <strong id="sourceCount">0</strong>
+              <small>公开 / 待公开分开标注</small>
+            </article>
+          </div>
+
+          <div class="overview-grid">
+            <section class="panel compact-panel">
+              <div class="section-head tight">
+                <div>
+                  <p class="eyebrow">Purpose</p>
+                  <h2>这个系统解决什么问题</h2>
+                </div>
+              </div>
+              <div class="purpose-list">
+                <div><strong>资料太散</strong><span>把论文列表、征稿方向、共享任务统一成一份可查数据。</span></div>
+                <div><strong>热点不直观</strong><span>用主题分类、关键词和数量分布展示哪些方向正在升温。</span></div>
+                <div><strong>回答需溯源</strong><span>问答页会引用代表论文和来源链接，避免只给没有依据的泛泛回答。</span></div>
+              </div>
+            </section>
+            <section class="panel compact-panel">
+              <div class="section-head tight">
+                <div>
+                  <p class="eyebrow">Trend Snapshot</p>
+                  <h2>高频趋势</h2>
+                </div>
+              </div>
+              <div id="trendSnapshot" class="mini-rank"></div>
+            </section>
+          </div>
+
+          <div class="overview-grid">
+            <section class="panel compact-panel">
+              <div class="section-head tight">
+                <div>
+                  <p class="eyebrow">Paper Samples</p>
+                  <h2>代表性论文样本</h2>
+                </div>
+              </div>
+              <select id="paperSampleSelect" class="sample-select" aria-label="选择代表性论文样本"></select>
+              <div id="paperSampleDetail" class="sample-detail"></div>
+            </section>
+            <section class="panel compact-panel">
+              <div class="section-head tight">
+                <div>
+                  <p class="eyebrow">Source Status</p>
+                  <h2>数据源进度</h2>
+                </div>
+              </div>
+              <div id="sourceSummary" class="source-grid compact-source-grid"></div>
+            </section>
+          </div>
+        </section>
+
+        <section class="view panel split" data-view="hotspots" aria-labelledby="hotspotsTitle" hidden>
+          <div>
+            <div class="section-head">
+              <div>
+                <p class="eyebrow">Hotspots</p>
+                <h2 id="hotspotsTitle">研究主题热度</h2>
+              </div>
+              <select id="topicSelect" aria-label="选择研究主题"></select>
+            </div>
+            <div class="bar-legend" aria-label="颜色说明">
+              <span><i class="legend-high"></i>高频</span>
+              <span><i class="legend-mid"></i>中频</span>
+              <span><i class="legend-low"></i>低频</span>
+            </div>
+            <div id="topicBars" class="bar-stack" aria-label="主题热度条形图"></div>
+          </div>
+          <div class="topic-detail">
+            <p class="eyebrow">Hotspot Brief</p>
+            <h3 id="topicTitle">主题详情</h3>
+            <p id="topicAnchor" class="muted"></p>
+            <div id="topicTerms" class="term-row"></div>
+          </div>
+          <div class="hotspot-table-wrap">
+            <div class="section-head tight">
+              <div>
+                <p class="eyebrow">Distribution Table</p>
+                <h2>主题分布明细</h2>
+              </div>
+            </div>
+            <div id="hotspotTable" class="data-table"></div>
+          </div>
+        </section>
+
+        <section class="view panel chat-view" data-view="chat" aria-labelledby="chatTitle" hidden>
+          <div class="qa-shell">
+            <section class="chat-panel" aria-label="论文知识库问答">
+              <div class="section-head">
+                <div>
+                  <p class="eyebrow">Paper Copilot</p>
+                  <h2 id="chatTitle">论文知识库问答</h2>
+                </div>
+                <span id="apiStatus" class="api-state">DeepSeek 状态检测中</span>
+              </div>
+              <div id="chatMessages" class="chat-messages" role="log" aria-live="polite"></div>
+              <form id="chatForm" class="chat-form">
+                <textarea id="chatInput" rows="3" placeholder="问一个和 2026 NLP 论文有关的问题，例如：RAG 方向有哪些代表论文？" aria-label="输入问题"></textarea>
+                <button id="chatButton" type="submit">发送</button>
+              </form>
+            </section>
+            <aside class="rag-panel">
+              <p class="eyebrow">Retrieved Evidence</p>
+              <h3>当前证据</h3>
+              <div id="chatEvidence" class="evidence-list">
+                <p class="muted">发送问题后，这里会显示被召回的论文证据。</p>
+              </div>
+              <div class="sample-questions" aria-label="示例问题">
+                <button type="button" class="secondary" data-question="2026 年 RAG 和信息检索方向有哪些代表论文？">RAG 代表论文</button>
+                <button type="button" class="secondary" data-question="智能体安全在 2026 NLP 论文里主要关注什么？">智能体安全</button>
+                <button type="button" class="secondary" data-question="给我推荐一个适合期末展示的 NLP 项目方向，并说明论文依据。">项目方向推荐</button>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <section class="view panel" data-view="knowledge" aria-labelledby="knowledgeTitle" hidden>
+          <div class="section-head">
+            <div>
+              <p class="eyebrow">Knowledge Base</p>
+              <h2 id="knowledgeTitle">论文知识库证据检索</h2>
+            </div>
+            <div class="search-tools">
+              <input id="queryInput" type="search" placeholder="输入 RAG、agent、中文、情感分析、NER..." aria-label="检索关键词" />
+              <button id="searchButton" type="button">搜索</button>
+              <button id="resetButton" type="button" class="secondary">重置</button>
+            </div>
+          </div>
+          <div class="filter-row" role="group" aria-label="记录类型筛选">
+            <button class="chip active" data-type="">全部</button>
+            <button class="chip" data-type="paper">论文</button>
+            <button class="chip" data-type="call_topic">征稿主题</button>
+            <button class="chip" data-type="shared_task">共享任务</button>
+          </div>
+          <div class="results-layout">
+            <div id="resultList" class="result-list" aria-live="polite"></div>
+            <aside class="evidence-panel">
+              <p class="eyebrow">Selected</p>
+              <div id="recordDetail" class="record-detail">
+                <h3>选择一条记录</h3>
+                <p>点击左侧结果，可以查看主题、关键词和来源链接。问答页会使用同一批证据生成回答。</p>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+      </main>
+    </div>
+    <script src="/app.js?v=20260609n"></script>
+  </body>
+</html>

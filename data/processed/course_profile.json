@@ -1,0 +1,239 @@
+{
+  "course": "自然语言处理技术",
+  "source_pdf": "L01-intro.pdf",
+  "page_count": 119,
+  "anchors": [
+    {
+      "page": 28,
+      "title": "NLP 研究内容",
+      "notes": "机器翻译、信息检索、自动文摘、文本分类、问答系统、信息抽取、情感分析、语音、OCR、多模态等。"
+    },
+    {
+      "page": 75,
+      "title": "NLP 处理难点",
+      "notes": "抽象性、组合性、歧义性、进化性、非规范性、主观性、知识性、难移植性。"
+    },
+    {
+      "page": 88,
+      "title": "现代汉语特定难度",
+      "notes": "汉语缺乏狭义形态，语法和语义灵活，词义、句义、语境理解困难。"
+    },
+    {
+      "page": 93,
+      "title": "基本方法",
+      "notes": "基于规则、统计方法、错误驱动学习、神经网络学习，以及理性主义与经验主义结合。"
+    },
+    {
+      "page": 119,
+      "title": "思考作业",
+      "notes": "选取顶会，从录用论文名中找热点，如文本分类、情感分析、NER、预训练模型占比等。"
+    }
+  ],
+  "topic_taxonomy": [
+    {
+      "id": "llm_agents_safety",
+      "label": "大语言模型、智能体与安全",
+      "course_anchor": "课件提到 ChatGPT/DeepSeek、预训练模型，以及 CCL 2026 的大语言模型与智能体、安全、对齐主题。",
+      "keywords": [
+        "large language model",
+        "language model",
+        "llm",
+        "agent",
+        "agents",
+        "alignment",
+        "safety",
+        "jailbreak",
+        "red teaming",
+        "bias",
+        "hallucination",
+        "refusal",
+        "unlearning",
+        "steering",
+        "preference",
+        "reasoning model",
+        "prompt"
+      ]
+    },
+    {
+      "id": "retrieval_qa",
+      "label": "信息检索、RAG 与问答",
+      "course_anchor": "课件第 28、36、47 页列出信息检索、问答系统、人机对话。",
+      "keywords": [
+        "retrieval",
+        "retrieve",
+        "retriever",
+        "rag",
+        "question answering",
+        "qa",
+        "reranking",
+        "ranking",
+        "search",
+        "query",
+        "evidence",
+        "knowledge-intensive",
+        "multi-hop",
+        "passage"
+      ]
+    },
+    {
+      "id": "machine_translation_multilingual",
+      "label": "机器翻译与多语种处理",
+      "course_anchor": "课件第 28、31 页列出机器翻译，课程也强调不同语言差异。",
+      "keywords": [
+        "translation",
+        "machine translation",
+        "translate",
+        "multilingual",
+        "cross-lingual",
+        "low-resource",
+        "language transfer",
+        "transliteration",
+        "bilingual",
+        "dialect",
+        "minority language"
+      ]
+    },
+    {
+      "id": "summarization_generation",
+      "label": "自动文摘与自然语言生成",
+      "course_anchor": "课件第 28、45 页列出自动文摘，课程后续应用也包含文本摘要。",
+      "keywords": [
+        "summarization",
+        "summary",
+        "summarize",
+        "generation",
+        "generate",
+        "caption",
+        "captioning",
+        "story",
+        "writing",
+        "narrative",
+        "text generation"
+      ]
+    },
+    {
+      "id": "classification_social_sentiment",
+      "label": "文本分类、情感与社会媒体计算",
+      "course_anchor": "课件第 28、46 页列出文本分类、情感分析、社会媒体处理。",
+      "keywords": [
+        "classification",
+        "categorization",
+        "sentiment",
+        "emotion",
+        "toxicity",
+        "hate speech",
+        "stance",
+        "social",
+        "social media",
+        "fact-checking",
+        "misinformation",
+        "detection",
+        "detecting",
+        "disinformation"
+      ]
+    },
+    {
+      "id": "information_extraction_kg",
+      "label": "信息抽取、NER 与知识图谱",
+      "course_anchor": "课件第 28 页列出信息抽取、知识表示，CCL 2026 主题包含知识图谱。",
+      "keywords": [
+        "information extraction",
+        "extraction",
+        "extract",
+        "entity",
+        "entities",
+        "relation",
+        "event extraction",
+        "named entity",
+        "ner",
+        "knowledge graph",
+        "ontology",
+        "schema linking",
+        "text-to-sql"
+      ]
+    },
+    {
+      "id": "linguistic_analysis",
+      "label": "词法、句法、语义与语用分析",
+      "course_anchor": "课件第 65、70-73、88 页强调语言层面、词法、句法、语义、语用和汉语难点。",
+      "keywords": [
+        "syntax",
+        "syntactic",
+        "semantic",
+        "semantics",
+        "pragmatic",
+        "pragmatics",
+        "word sense",
+        "polysemy",
+        "morphology",
+        "parsing",
+        "discourse",
+        "acceptability",
+        "lexical",
+        "grammar",
+        "ambiguity"
+      ]
+    },
+    {
+      "id": "speech_multimodal_ocr",
+      "label": "语音、OCR 与多模态处理",
+      "course_anchor": "课件第 28、49、50 页列出文字识别、语音技术、多模态信息处理。",
+      "keywords": [
+        "multimodal",
+        "multi-modal",
+        "vision-language",
+        "vlm",
+        "visual",
+        "image",
+        "video",
+        "speech",
+        "audio",
+        "ocr",
+        "document",
+        "layout",
+        "radiology"
+      ]
+    },
+    {
+      "id": "evaluation_efficiency",
+      "label": "评测、鲁棒性与高效模型",
+      "course_anchor": "课程 project 要求有测试语料、结果分析；近年 NLP 强调评测、效率、可信性。",
+      "keywords": [
+        "evaluation",
+        "benchmark",
+        "calibration",
+        "robustness",
+        "robust",
+        "efficient",
+        "efficiency",
+        "pruning",
+        "quantization",
+        "uncertainty",
+        "contamination",
+        "confidence",
+        "faithfulness",
+        "interpretability",
+        "explanation"
+      ]
+    },
+    {
+      "id": "chinese_information_processing",
+      "label": "中文信息处理与中文计算",
+      "course_anchor": "课件第 24、86-88 页强调中文信息处理、汉语无空格、形态少、语义灵活等特点。",
+      "keywords": [
+        "chinese",
+        "chinese computing",
+        "ccl",
+        "nlpcc",
+        "hanzi",
+        "word segmentation",
+        "segmentation",
+        "中文",
+        "汉语",
+        "中文信息处理",
+        "中国",
+        "中文计算"
+      ]
+    }
+  ]
+}

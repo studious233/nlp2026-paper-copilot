@@ -1,0 +1,11 @@
+﻿topic_id,topic,count,top_terms,course_anchor
+llm_agents_safety,大语言模型、智能体与安全,381,"prompt, vision-language, benchmarking, code, preference, reasoning, vectors, cultural, bias, optimization",课件提到 ChatGPT/DeepSeek、预训练模型，以及 CCL 2026 的大语言模型与智能体、安全、对齐主题。
+linguistic_analysis,词法、句法、语义与语用分析,152,"discourse, semantic, pragmatic, live, experts, semantics, transformer, aggregation, scale, continual",课件第 65、70-73、88 页强调语言层面、词法、句法、语义、语用和汉语难点。
+evaluation_efficiency,评测、鲁棒性与高效模型,130,"robust, efficient, evaluation, benchmarks, pruning, explanations, benchmark, confidence, creativity, robustness",课程 project 要求有测试语料、结果分析；近年 NLP 强调评测、效率、可信性。
+classification_social_sentiment,文本分类、情感与社会媒体计算,64,"detecting, detection, emotion, classification, hallucination, fact-checking, code, social, offensive, error",课件第 28、46 页列出文本分类、情感分析、社会媒体处理。
+retrieval_qa,信息检索、RAG 与问答,59,"retrieval-augmented, answering, retrieval, rag, dense, ranking, query, multi-hop, table, long-context",课件第 28、36、47 页列出信息检索、问答系统、人机对话。
+speech_multimodal_ocr,语音、OCR 与多模态处理,51,"vision-language, multimodal, multi-modal, image, speech, visual, documents, video, audio, document",课件第 28、49、50 页列出文字识别、语音技术、多模态信息处理。
+machine_translation_multilingual,机器翻译与多语种处理,42,"machine, low-resource, cross-lingual, multilingual, translation, bias, adaptation, english, latent, methods",课件第 28、31 页列出机器翻译，课程也强调不同语言差异。
+information_extraction_kg,信息抽取、NER 与知识图谱,40,"relation, knowledge, automated, entity, graph, schema, graphs, named, linking, temporal",课件第 28 页列出信息抽取、知识表示，CCL 2026 主题包含知识图谱。
+chinese_information_processing,中文信息处理与中文计算,23,"ccl, 征稿主题, nlpcc, 共享任务, segmentation, chinese, subword, shared, texts, dynasties",课件第 24、86-88 页强调中文信息处理、汉语无空格、形态少、语义灵活等特点。
+summarization_generation,自动文摘与自然语言生成,20,"summarization, retrieval-augmented, generation, controlled, creative, captioning, task, contrastive, guided, generate",课件第 28、45 页列出自动文摘，课程后续应用也包含文本摘要。
